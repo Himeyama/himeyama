@@ -11,21 +11,23 @@
 
 </div>
 
+### [local-llm-app](https://github.com/Himeyama/local-llm-app) - エディタ・ターミナル付きのローカル LLM アプリ
+<img width="600" src="https://github.com/user-attachments/assets/9bccc573-a60b-4146-b462-f18ffe5993a2" />
+
+### [HSIS](https://github.com/Himeyama/hsis) - インストーラー作成アプリ
+<img width="600" src="https://github.com/user-attachments/assets/6e9dd7e8-513f-4cfa-87d7-1fb8c2e9608d" />
+
 ### [Chlorella](https://github.com/Himeyama/Chlorella) - 表計算ソフト
 <img width="600" src="https://github.com/user-attachments/assets/d38973cb-faa3-4886-94e6-255d50d9ed2b" />
 
 ### [MynaAuth](https://github.com/Himeyama/MynaAuth) - マイナンバーカードによる Windows サインインシステム
 <img width="600" src="https://github.com/user-attachments/assets/4ea25d0b-6996-4b88-90ea-3b57b8722dc2" />
 
+### [Seeker](https://github.com/Himeyama/Seeker) - ファイル検索アプリ
+<img width="600" src="https://github.com/user-attachments/assets/a607f11d-f1fd-4ce7-bf07-9bd2c403d3d3" />
+
 ### [HikariVideoEditor](https://github.com/Himeyama/HikariVideoEditor) - 生成 AI 対応動画編集アプリ
 <img width="600" src="https://github.com/user-attachments/assets/6a1b72ce-b3df-4f32-a02e-0fb063b04e88" />
-
-### [HSIS](https://github.com/Himeyama/hsis) - インストーラー作成アプリ
-<img width="600" src="https://github.com/user-attachments/assets/6e9dd7e8-513f-4cfa-87d7-1fb8c2e9608d" />
-
-### [local-llm-app](https://github.com/Himeyama/local-llm-app) - エディタ・ターミナル付きのローカル LLM アプリ
-
-<img width="600" src="https://github.com/user-attachments/assets/9bccc573-a60b-4146-b462-f18ffe5993a2" />
 
 ### [Sodalite](https://github.com/Himeyama/Sodalite) - SD/SDXL による画像生成アプリ
 
