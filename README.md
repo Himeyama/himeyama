@@ -14,6 +14,9 @@
 ### [local-llm-app](https://github.com/Himeyama/local-llm-app) - エディタ・ターミナル付きのローカル LLM アプリ
 <img width="600" src="https://github.com/user-attachments/assets/1f52e1f8-f202-4c91-8854-1f6d0415ba40" />
 
+### [hpdf](https://github.com/Himeyama/hpdf) - PDF のページ編集ソフト
+<img width="600" src="https://github.com/user-attachments/assets/156270db-56bb-4ef1-aae8-ec559d497988" />
+
 ### [HSIS](https://github.com/Himeyama/hsis) - インストーラー作成アプリ
 <img width="600" src="https://github.com/user-attachments/assets/6e9dd7e8-513f-4cfa-87d7-1fb8c2e9608d" />
 
